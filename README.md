@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=220&section=header&text=Venu%20Gopala%20Reddy%20Eppala&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AWS%20%7C%20DevOps%20%7C%20Cloud%20Infrastructure&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:131A22,100:FF9900&height=220&section=header&text=Venu%20Gopala%20Reddy%20Eppala&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AWS%20%7C%20DevOps%20%7C%20Cloud%20Infrastructure&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://yourportfolio.com">
-  <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-FF9900?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/venugopalareddy46">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+cloud+infrastructure+that+doesn't+break;Terraform+%7C+AWS+%7C+CI%2FCD+%7C+Kubernetes;DevOps+Engineer+Intern+%40+Visys+Cloud+Technologies;Automating+everything+that+can+be+automated." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=Building+cloud+infrastructure+that+doesn't+break;Terraform+%7C+AWS+%7C+CI%2FCD+%7C+Kubernetes;DevOps+Engineer+Intern+%40+Visys+Cloud+Technologies;Automating+everything+that+can+be+automated." alt="Typing SVG" />
 
 </div>
 
@@ -88,12 +88,12 @@ Currently a **DevOps Engineer Intern at Visys Cloud Technologies**, where I work
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=venugopalareddy46&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=venugopalareddy46&theme=tokyonight&hide_border=true&background=0d1117&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=venugopalareddy46&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FF9900&icon_color=FF9900&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=venugopalareddy46&theme=tokyonight&hide_border=true&background=0d1117&stroke=FF9900&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venugopalareddy46&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venugopalareddy46&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=c9d1d9" />
 
 </div>
 
@@ -178,7 +178,7 @@ Provisioned four EC2 instances, deployed Node Exporter across all of them, and b
 <img src="https://img.shields.io/badge/AWS_SAA--C03-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-<img src="https://img.shields.io/badge/System_Design-0f172a?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/System_Design-FF9900?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/Python_(Boto3)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -217,10 +217,10 @@ Provisioned four EC2 instances, deployed Node Exporter across all of them, and b
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=venugopalareddy46&label=Profile+Views&color=38BDF8&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=venugopalareddy46&label=Profile+Views&color=FF9900&style=for-the-badge" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:131A22&height=100&section=footer" width="100%"/>
 
 </div>
