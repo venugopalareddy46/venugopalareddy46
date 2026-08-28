@@ -1,19 +1,29 @@
-# 🚀 Venu Gopala Reddy
+<div align="center">
+<h1 align="center">
+  ✨ 𝐕𝐞𝐧𝐮 𝐆𝐨𝐩𝐚𝐥𝐚 𝐑𝐞𝐝𝐝𝐲 ✨
+</h1>
 
 <h3 align="center">
 ☁️ Cloud & DevOps Engineer | AWS | Terraform | Docker | Kubernetes | CI/CD | GitOps
 </h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud-DevOps-blue?style=for-the-badge"/>
+<p>
   <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
   <img src="https://img.shields.io/badge/Terraform-IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitOps-Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DevSecOps-Security-red?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Monitoring-Prometheus%20%7C%20Grafana-orange?style=for-the-badge"/>
+</p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=venugopalareddy46&label=Profile%20Views&color=blue&style=for-the-badge"/>
 </p>
+</div>
 
 ---
 
